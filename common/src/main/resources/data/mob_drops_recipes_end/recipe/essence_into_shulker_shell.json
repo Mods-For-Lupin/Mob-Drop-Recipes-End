@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "e2i",
+  "key": {
+    "E": "mob_drops_recipes_end:end_essence_uncommon"
+  },
+  "pattern": [
+    "   ",
+    "EE ",
+    "   "
+  ],
+  "result": {
+    "id": "minecraft:shulker_shell"
+  },
+  "show_notification": true
+}
